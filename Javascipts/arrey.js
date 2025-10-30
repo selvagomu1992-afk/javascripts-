@@ -11,3 +11,4 @@ console.table(b);
 let c=new Array("Selva",32,true,
     {mark1:10,mark2:20,mark:30});
     console.table(c);
+console (d)
